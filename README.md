@@ -30,9 +30,10 @@ This repository contains a Power BI dashboard that analyzes online retail transa
 **Uday Kiran**  
 🎓 B.Com (Computer Applications), Tapasya Degree College  
 📈 Data Analytics Intern at Novitech Pvt. Ltd.  
-🔧 Skills: Power BI, Excel, Tally ERP 9, Communication, Data Visualization  
+🔧 Skills: Power BI, Excel, Communication, Data Visualization  
 🌐 [GitHub](https://github.com/vanga-uday-kiran-07)
 
 ---
 
 ### ⭐ Star this repo if you like it!
+
